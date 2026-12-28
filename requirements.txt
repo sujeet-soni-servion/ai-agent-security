@@ -1,0 +1,21 @@
+# Python 3.12. Install: pip install -r requirements.txt
+# Versions are the ones the security tests ran against.
+
+# Vector store and RAG pipeline
+chromadb==1.5.9
+langchain-chroma==1.2.0
+langchain-core==1.9.7
+langchain-text-splitters==1.2.0
+
+# Model providers (Ollama by default, OpenAI optional)
+langchain-ollama==1.2.0
+langchain-openai==1.8.11
+
+# Evaluation (ragas_evaluation.py)
+ragas==0.4.4
+langchain-community==0.4.2  # not imported here; ragas needs it, pinned to a working version
+datasets==5.2.0
+
+# Data handling
+pandas==3.1.2
+numpy==2.5.5
